@@ -9098,3 +9098,12 @@ timestamp_utc,city,mgm_id,source,condition,temperature,cloud,precip_1h,precip_6h
 2026-12-26T09:37,Erzurum,92501,OpenMeteo,3,2.4,100,0.0,,61
 2026-12-26T09:37,Gaziantep,92701,MGM,CB,9.8,-9999,0,0,42
 2026-12-26T09:37,Gaziantep,92701,OpenMeteo,61,8.4,100,0.1,,45
+2026-12-26T17:32,Istanbul,93401,MGM,CB,6.8,7,0,0,90
+2026-12-26T17:32,Istanbul,93401,OpenMeteo,3,6.6,94,0.0,,78
+2026-12-26T17:32,Izmir,93501,MGM,CB,11.1,5,0,0.12,74
+2026-12-26T17:32,Izmir,93501,OpenMeteo,3,11.7,100,0.0,,71
+2026-12-26T17:32,Antalya,90701,MGM,HHY,12.9,-9999,2.7,4.3,90
+2026-12-26T17:32,Antalya,90701,OpenMeteo,80,14.1,100,0.45,,91
+2026-12-26T17:32,Ankara,90601,MGM,CB,7,7,0,0,79
+2026-12-26T17:32,Ankara,90601,OpenMeteo,3,7.0,80,0.0,,76
+2026-12-26T17:32,Gaziantep,92701,OpenMeteo,3,5.1,93,0.0,,77
